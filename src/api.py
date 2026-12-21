@@ -32,7 +32,7 @@ app = FastAPI(
     version="1.0.0"
 )
 
-UPLOAD_DIR = Path("C:/Users/Admin/Desktop/FinancialResearchRAG/data/uploads")
+UPLOAD_DIR = Path("data/uploads")
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
 class QuestionRequest(BaseModel):

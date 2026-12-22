@@ -13,6 +13,12 @@ The system combines semantic search, keyword retrieval, cross-encoder reranking,
 ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED)
 ![AWS](https://img.shields.io/badge/AWS-EC2-orange)
 
+## Project Demo
+
+Watch the application demonstration to explore its workflow, user interface, and financial question-answering capabilities.
+
+[![Watch Demo](https://img.shields.io/badge/Watch-Project_Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/Zq2oOEeR0D8)
+
 ## Problem Statement
 
 Financial annual reports often contain hundreds of pages, making manual information extraction time-consuming.
